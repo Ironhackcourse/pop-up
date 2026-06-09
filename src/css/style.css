@@ -1,0 +1,216 @@
+/* ==========================================================================
+   1. VARIABLES Y CONFIGURACIÓN GLOBAL
+   ========================================================================== */
+:root {
+    --red: #e84c3d;
+    --grey: #e4e2e2;
+    --dark-blue: #2c3e50;
+    --light-bg: #f4f7f6;
+    --border-color: #e0e0e0;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--light-bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.25rem;
+}
+
+/* ==========================================================================
+   2. COMPONENTES COMPARTIDOS 
+   ========================================================================== */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: var(--dark-blue);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.exercise {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    border-left: 5px solid #3498db;
+}
+
+
+/* Elementos de Formulario Comunes */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: var(--transition-smooth);
+}
+
+input:focus,
+select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    width: 100%;
+    transition: var(--transition-smooth);
+    margin: 10px 0;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.btn-diagnostico {
+    background: #27ae60;
+}
+
+.btn-diagnostico:hover {
+    background: #219653;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+}
+
+#popup-overlay {
+    display: none;
+    top: 0;
+    left: 0;
+    width: 400px;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#popup-content {
+    background: linear-gradient(rgba(77, 64, 64, 0.6), rgba(205, 189, 189, 0.6)),
+        url('https://picsum.photos/1200/500?random=1');
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 80%;
+}
+
+.text-pop{
+ color:white;
+    margin-top: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+
+.controles {
+    margin-bottom: 30px;
+}
+
+.almacen {
+    border: 2px solid #ccc;
+    padding: 20px;
+    height: 300px;
+    position: relative;
+    background-color: #f9f9f9;
+}
+
+/* Estilo general de las cajas */
+.caja {
+    width: 80px;
+    height: 80px;
+    background-color: #ff9800;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+    cursor: pointer; 
+
+    animation-name: moverHorizontal;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+
+    animation-play-state: paused; 
+}
+
+
+.caja2 { background-color: #2196f3; }
+.caja3 { background-color: #4caf50; }
+
+
+@keyframes moverHorizontal {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(400px); }
+}
+
+
+.semaforo{
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    height: 300px;
+    position: relative;
+    background-color: #f9f9f9;
+    
+}
+
+.luz{
+    width: 80px;
+    height: 80px;
+    background-color: #282827;
+    display: flex;
+    margin-bottom: 15px;
+    border-radius: 50%;
+}
+
+/* #verde { background-color: #21f325;}
+#amarillo { background-color: #f3e921;}
+#rojo { background-color: #f32121;} */

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pop-up</title>
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="exercise card">
+        <h2>POP - UP</h2>
+        <button id="mostrar-anuncio">Mostrar Anuncio</button>
+        <div id="popup-overlay">
+          <div id="popup-content">
+            <h2 class="text-pop">Contenido de publicidad</h2>
+            <p class="text-pop">
+              ¡Haz clic en cualquier lugar de esta ventana para cerrarla y
+              volver al sitio!
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="exercise card">
+        <h2>Cajas</h2>
+        <div class="controles">
+          <button id="palanca">Palanca (Mover/Parar)</button>
+          <button id="boton-parar">Botón de Parada de Emergencia</button>
+        </div>
+        <div class="almacen">
+          <div class="caja caja1">Caja 1</div>
+          <div class="caja caja2">Caja 2</div>
+          <div class="caja caja3">Caja 3</div>
+        </div>
+      </div>
+
+      <div class="exercise card">
+        <h2>Semáforo</h2>
+       <button id="buttonSemaforo">iniciar</button>
+        <div class="semaforo">
+          <div class="luz" id="verde"></div>
+          <div class="luz" id="amarillo"></div>
+          <div class="luz" id="rojo"></div>
+        </div>
+      </div>
+
+    </div>
+    <script src="src/js/main.js"></script>
+  </body>
+</html>
